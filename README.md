@@ -2,6 +2,17 @@
 
 A full-stack developer portfolio by Faria WebDev built with the MERN stack (MongoDB, Express.js, React.js, Node.js). Features a complete admin dashboard with CMS capabilities, real-time notifications, and premium UI/UX.
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20App-f97316?style=for-the-badge)]( https://sweethome-af5g.onrender.com )
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)]( https://github.com/faria-rashid-ananna65/Real-Estate-Web-App)
+[![Stack](https://img.shields.io/badge/Stack-MERN-339933?style=for-the-badge&logo=mongodb&logoColor=white)](#tech-stack)
+
+Website Screenshots
+![Homepage Screenshot](./screenshots/home.png)
+![Menu & Cart](./screenshots/menu.png)
+![Admin Dashboard](./screenshots/admin.png)
+---
+
+
 ## Tech Stack
 
 **Frontend:** React.js, React Router DOM, Tailwind CSS, Framer Motion, Axios, React Icons, Lucide React, Socket.io Client
@@ -60,7 +71,6 @@ IMAGEKIT_PUBLIC_KEY=your_key
 IMAGEKIT_PRIVATE_KEY=your_key
 IMAGEKIT_URL_ENDPOINT=your_url
 CLIENT_URL=http://localhost:3000
-```
 
 
 
@@ -87,9 +97,10 @@ CLIENT_URL=http://localhost:3000
 | POST | /api/upload | Yes | Upload image |
 | GET | /api/dashboard | Yes | Get dashboard stats |
 
+
 ## Folder Structure
 
-```
+```text
 portfolio/
 ├── backend/
 │   ├── config/
@@ -117,6 +128,12 @@ portfolio/
 │   └── tailwind.config.js
 └── README.md
 ```
+
+### Author
+
+**Faria (Faria WebDev)**
+**GitHub: (https://github.com/faria-rashid-ananna65)**
+**LinkedIn: (https://www.linkedin.com/in/faria-rashid-ananna-a06839335)**
 
 ## License
 
