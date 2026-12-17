@@ -2,8 +2,8 @@
 
 A full-stack developer portfolio by Faria WebDev built with the MERN stack (MongoDB, Express.js, React.js, Node.js). Features a complete admin dashboard with CMS capabilities, real-time notifications, and premium UI/UX.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20App-f97316?style=for-the-badge)]( https://sweethome-af5g.onrender.com )
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)]( https://github.com/faria-rashid-ananna65/Real-Estate-Web-App)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20App-f97316?style=for-the-badge)]( https://portfolio-dqki.onrender.com )
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github)]( https://github.com/faria-rashid-ananna65/Portfolio)
 [![Stack](https://img.shields.io/badge/Stack-MERN-339933?style=for-the-badge&logo=mongodb&logoColor=white)](#tech-stack)
 
 Website Screenshots
